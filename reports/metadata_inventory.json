@@ -1,0 +1,65 @@
+[
+  {
+    "file": "Complete Guide to Foolproof AI Agent Prompts.md",
+    "type": "markdown",
+    "role": "prompt governance",
+    "primary_contribution": "scope anchors, prohibitions, explicit quality requirements, ambiguity defense",
+    "priority": "high"
+  },
+  {
+    "file": "Claudeflow-Royse.md",
+    "type": "markdown",
+    "role": "execution coordination",
+    "primary_contribution": "sequential orchestration, memory handoff, forward-looking agent prompts",
+    "priority": "high"
+  },
+  {
+    "file": "Moral Frameworks in AI Methodology (Chat Session).md",
+    "type": "markdown",
+    "role": "model-tier strategy",
+    "primary_contribution": "advisory -> execution -> GAN reviewer pattern, code-vault idea",
+    "priority": "high"
+  },
+  {
+    "file": "Pasted text.txt",
+    "type": "text",
+    "role": "evaluation discipline",
+    "primary_contribution": "clarify-plan-execute-critique-score-SWOT-optimize sequence",
+    "priority": "high"
+  },
+  {
+    "file": "preview.html",
+    "type": "html",
+    "role": "portal seed",
+    "primary_contribution": "text-first wiki / architecture portal pattern",
+    "priority": "medium"
+  },
+  {
+    "file": "EternalSynergy.docx",
+    "type": "docx",
+    "role": "filesystem architecture",
+    "primary_contribution": "ICM, stage folders, context contracts, human-edit surfaces",
+    "priority": "high"
+  },
+  {
+    "file": "The False Comfort of Dashboards.docx",
+    "type": "docx",
+    "role": "interface philosophy",
+    "primary_contribution": "text-first, weak-signal, anti-dashboard abstraction critique",
+    "priority": "medium"
+  },
+  {
+    "file": "usacf.zip",
+    "type": "zip",
+    "role": "multi-agent suite",
+    "primary_contribution": "specialized agents for ambiguity, structure, risk, gaps, synthesis, confidence",
+    "priority": "high"
+  },
+  {
+    "file": "setting_up_fabric_and_codex_application.zip",
+    "type": "zip",
+    "role": "operator tooling",
+    "primary_contribution": "WezTerm harness, Twelve-Factor alignment, PowerShell-first setup, evidence-linked shell workflows",
+    "priority": "high"
+  }
+]

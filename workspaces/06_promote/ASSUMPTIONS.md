@@ -1,0 +1,7 @@
+# Assumptions
+
+## Confirmed
+
+## Working
+
+## Risky

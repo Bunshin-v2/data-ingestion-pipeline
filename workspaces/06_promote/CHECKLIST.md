@@ -1,0 +1,4 @@
+- [ ] Inputs reviewed
+- [ ] Assumptions updated
+- [ ] Output drafted
+- [ ] Ready for next stage
